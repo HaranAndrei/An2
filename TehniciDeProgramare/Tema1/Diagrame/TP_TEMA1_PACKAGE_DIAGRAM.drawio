@@ -1,0 +1,54 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0" version="29.6.4">
+  <diagram name="Page-1" id="sbdn6y3fWDc3V9inoqre">
+    <mxGraphModel dx="1034" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-13" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="GUI" vertex="1">
+          <mxGeometry height="100" width="150" x="170" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-14" parent="sCLVxQn5olDgYiPLcLDC-13" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="MainFrame" vertex="1">
+          <mxGeometry height="70" relative="1" width="150" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-15" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="Data Model" vertex="1">
+          <mxGeometry height="100" width="150" x="630" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-16" parent="sCLVxQn5olDgYiPLcLDC-15" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="Employee&lt;br&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt; Task&lt;br&gt;SimpleTask&lt;br&gt;ComplexTask" vertex="1">
+          <mxGeometry height="70" relative="1" width="150" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-17" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="Business Logic" vertex="1">
+          <mxGeometry height="100" width="150" x="380" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-18" parent="sCLVxQn5olDgYiPLcLDC-17" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="TaskManagement&lt;br&gt;Utility" vertex="1">
+          <mxGeometry height="70" relative="1" width="150" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-19" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="Data Access" vertex="1">
+          <mxGeometry height="100" width="150" x="130" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-20" parent="sCLVxQn5olDgYiPLcLDC-19" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="Serialization" vertex="1">
+          <mxGeometry height="70" relative="1" width="150" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-21" edge="1" parent="1" source="sCLVxQn5olDgYiPLcLDC-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="sCLVxQn5olDgYiPLcLDC-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-22" edge="1" parent="1" source="sCLVxQn5olDgYiPLcLDC-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=150;exitDy=65;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="sCLVxQn5olDgYiPLcLDC-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-23" edge="1" parent="1" source="sCLVxQn5olDgYiPLcLDC-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=47.5;entryPerimeter=0;" target="sCLVxQn5olDgYiPLcLDC-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sCLVxQn5olDgYiPLcLDC-24" edge="1" parent="1" source="sCLVxQn5olDgYiPLcLDC-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.011;entryY=0.136;entryDx=0;entryDy=0;entryPerimeter=0;" target="sCLVxQn5olDgYiPLcLDC-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

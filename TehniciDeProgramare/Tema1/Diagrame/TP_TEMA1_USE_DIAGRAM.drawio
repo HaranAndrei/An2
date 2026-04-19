@@ -1,0 +1,151 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0" version="29.6.4">
+  <diagram name="Page-1" id="9Hjey5iqN4C6UadTdbed">
+    <mxGraphModel dx="1034" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="400" as="sourcePoint" />
+            <mxPoint x="160" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-4" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="400" as="sourcePoint" />
+            <mxPoint x="130" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="320" as="sourcePoint" />
+            <mxPoint x="220" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="70" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="320" as="sourcePoint" />
+            <mxPoint x="30" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-10" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="510" width="510" x="360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-12" edge="1" parent="1" source="5-4HoWw3ZAAwle_7HCGI-10" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.159;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.002;exitY=0.153;exitDx=0;exitDy=0;exitPerimeter=0;" target="5-4HoWw3ZAAwle_7HCGI-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="140" as="sourcePoint" />
+            <mxPoint x="670" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="TaskManagement, Utility" vertex="1">
+          <mxGeometry height="40" width="240" x="490" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="700" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Add employee" vertex="1">
+          <mxGeometry height="30" width="120" x="700" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="700" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Add simple task" vertex="1">
+          <mxGeometry height="30" width="110" x="700" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="700" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Add complex&amp;nbsp; task" vertex="1">
+          <mxGeometry height="30" width="120" x="700" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="700" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Assign task to employee" vertex="1">
+          <mxGeometry height="30" width="110" x="705" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="View employees and tasks" vertex="1">
+          <mxGeometry height="30" width="100" x="410" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Modify task status" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Calculate Employee Work Duration" vertex="1">
+          <mxGeometry height="30" width="110" x="405" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="View &amp;gt;40h Employees" vertex="1">
+          <mxGeometry height="35" width="115" x="405" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5-4HoWw3ZAAwle_7HCGI-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="260" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-32" edge="1" parent="1" style="endArrow=classic;startArrow=none;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;startFill=0;" target="5-4HoWw3ZAAwle_7HCGI-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="270" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5-4HoWw3ZAAwle_7HCGI-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="310" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="5-4HoWw3ZAAwle_7HCGI-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="320" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="5-4HoWw3ZAAwle_7HCGI-27" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="350" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5-4HoWw3ZAAwle_7HCGI-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="440" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5-4HoWw3ZAAwle_7HCGI-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="480" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5-4HoWw3ZAAwle_7HCGI-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="5-4HoWw3ZAAwle_7HCGI-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="210" y="510" as="sourcePoint" />
+            <mxPoint x="450" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
