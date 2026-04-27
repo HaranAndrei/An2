@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="E6RP3xrLnCG9l02-vln4">
+    <mxGraphModel dx="1022" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mulvVY624EcZEQycr-kG-1" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="GUI" vertex="1">
+          <mxGeometry height="100" width="140" x="110" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mulvVY624EcZEQycr-kG-2" parent="mulvVY624EcZEQycr-kG-1" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="GUI.SimulationFrame" vertex="1">
+          <mxGeometry height="70" relative="1" width="140" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mulvVY624EcZEQycr-kG-5" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="BusinessLogic" vertex="1">
+          <mxGeometry height="100" width="150" x="570" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="mulvVY624EcZEQycr-kG-6" parent="mulvVY624EcZEQycr-kG-5" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="BusinessLogic.SimulationManager&lt;div&gt;BusinessLogic.Scheduler&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" relative="1" width="150" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mulvVY624EcZEQycr-kG-7" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="Model" vertex="1">
+          <mxGeometry height="100" width="150" x="370" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="mulvVY624EcZEQycr-kG-8" parent="mulvVY624EcZEQycr-kG-7" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="Model.Client&lt;div&gt;Model.Server&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" relative="1" width="150" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mulvVY624EcZEQycr-kG-9" edge="1" parent="1" source="mulvVY624EcZEQycr-kG-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=30;entryPerimeter=0;" target="mulvVY624EcZEQycr-kG-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mulvVY624EcZEQycr-kG-10" edge="1" parent="1" source="mulvVY624EcZEQycr-kG-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=150;entryDy=65;entryPerimeter=0;" target="mulvVY624EcZEQycr-kG-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
