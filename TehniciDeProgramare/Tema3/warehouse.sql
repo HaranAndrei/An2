@@ -1,0 +1,24 @@
+CREATE DATABASE IF NOT EXISTS warehouse;
+USE warehouse;
+
+CREATE TABLE IF NOT EXISTS client (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS product (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  price DOUBLE NOT NULL,
+  stock INT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS `order` (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  client_id INT NOT NULL,
+  product_id INT NOT NULL,
+  quantity INT NOT NULL,
+  FOREIGN KEY (client_id) REFERENCES client(id),
+  FOREIGN KEY (product_id) REFERENCES product(id)
+);
